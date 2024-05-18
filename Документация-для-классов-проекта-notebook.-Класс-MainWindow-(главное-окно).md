@@ -1,7 +1,3 @@
-Welcome to the FutureDrawer wiki!
-Документация проекта:
-# Документация для классов проекта "notebook"
-
 ## MainWindow
 
 ### Описание
